@@ -1,0 +1,11 @@
+C:\Users\RK\source\repos\project2\project2\obj\Debug\project2.csproj.AssemblyReference.cache
+C:\Users\RK\source\repos\project2\project2\obj\Debug\StudentGradeManager.Form1.resources
+C:\Users\RK\source\repos\project2\project2\obj\Debug\project2.Properties.Resources.resources
+C:\Users\RK\source\repos\project2\project2\obj\Debug\project2.csproj.GenerateResource.cache
+C:\Users\RK\source\repos\project2\project2\obj\Debug\project2.csproj.CoreCompileInputs.cache
+C:\Users\RK\source\repos\project2\project2\bin\Debug\project2.exe.config
+C:\Users\RK\source\repos\project2\project2\bin\Debug\project2.exe
+C:\Users\RK\source\repos\project2\project2\bin\Debug\project2.pdb
+C:\Users\RK\source\repos\project2\project2\obj\Debug\project2.exe
+C:\Users\RK\source\repos\project2\project2\obj\Debug\project2.pdb
+C:\Users\RK\source\repos\project2\project2\obj\Debug\project2.exe.config
